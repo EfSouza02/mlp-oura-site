@@ -1,0 +1,30 @@
+/* Minimal static styles. No external fonts, scripts or trackers. */
+:root{--burgundy:#76243f;--rose:#b76e87;--blush:#ebcdd7;--ivory:#fbf6f5;--espresso:#39252e;--lavender:#e4dcef;--beige:#efe4d8;
+--sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--serif:ui-serif,Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ivory);color:var(--espresso);font:16px/1.65 var(--sans)}
+.wrap{max-width:42rem;margin:0 auto;padding:1.25rem 1.25rem 3rem}
+header.site{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 1rem;padding:1rem 0 1.25rem;border-bottom:1px solid var(--blush)}
+.brand{font-family:var(--serif);font-size:1.25rem;color:var(--burgundy);text-decoration:none;font-weight:600}
+nav a{color:var(--burgundy);text-decoration:none;margin-left:1rem;padding:.4rem 0;display:inline-block}
+nav a:hover,nav a[aria-current="page"]{text-decoration:underline;text-underline-offset:4px}
+h1{font-family:var(--serif);color:var(--burgundy);font-size:2rem;line-height:1.2;margin:2rem 0 .5rem}
+h2{font-family:var(--serif);color:var(--burgundy);font-size:1.25rem;margin:2rem 0 .5rem}
+p,li{max-width:65ch}
+a{color:var(--burgundy)}
+.lead{font-size:1.125rem;color:var(--espresso)}
+.meta{color:#6b5560;font-size:.9rem}
+.card{background:#fff;border-radius:20px;padding:1.1rem 1.25rem;margin:1.25rem 0;box-shadow:0 1px 8px rgba(118,36,63,.08)}
+.card.blush{background:var(--blush)}
+.card.lav{background:var(--lavender)}
+ul{padding-left:1.25rem}
+li{margin:.3rem 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem;background:#fff;border-radius:16px;overflow:hidden}
+th,td{text-align:left;padding:.6rem .8rem;border-bottom:1px solid var(--blush);vertical-align:top}
+th{background:var(--beige);color:var(--espresso)}
+.table-scroll{overflow-x:auto}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--blush);color:#6b5560;font-size:.85rem}
+footer a{margin-right:1rem}
+@media (max-width:480px){h1{font-size:1.6rem}nav a{margin-left:.75rem}}
+@media (max-width:480px){nav a:first-child{margin-left:0}}
